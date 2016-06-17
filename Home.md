@@ -1,2 +1,2 @@
-Welcome to the tmp wiki!
+Welcome to the tmp wiki!  
 Test  
